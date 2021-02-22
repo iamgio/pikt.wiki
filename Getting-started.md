@@ -1,0 +1,18 @@
+1) **Download** pikt.jar from the [releases](https://github.com/iAmGio/pikt/releases) section and put it anywhere. Make sure Java 8 or above is installed.
+2) Generate a **color scheme** with default values. This operation is optional, however using an external scheme is always preferred over using the internal one as some values may change from version to version.  
+In order to generate a scheme run the following command: `java -jar pikt.jar createscheme=name`  
+This will create a `.properties` file in the same folder as the JAR file. If you want to pick another location use an absolute path instead.
+3) Create a white-filled image with any editor you want. I personally use Photoshop, but any tool that allows you to zoom in enough will be good.  
+A 5x5 PNG image will fit for now.
+
+To check if you have done everything right until now run Pikt with the following command:  
+```
+java -Dsource=your_image.png -Dcolors=your_scheme.properties -jar pikt.jar -printoutput -nocompile
+```  
+This should print an empty output, which is normal since your source image is blank.
+
+4) Download the [Kotlin compiler](https://kotlinlang.org/docs/command-line.html) and extract it anywhere. Pikt supports compilation on both the JVM and native compiler and interpretation only on the JVM.
+
+5) Choose whether the JVM or the native compiler (or both) should be used. Declare these properties (before the `-jar`) depending on the compiler you are willing to use:  
+* `-Djvmcompiler=jvm_kotlin_compiler_path/kotlinc/bin/kotlinc` (+ `.bat` on Windows)
+* `-Dnativecompiler=native_kotlin_compiler_path/bin/kotlinc` (+ `.bat` on Windows)
