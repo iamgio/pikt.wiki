@@ -4,8 +4,7 @@
 In order to generate a scheme run the following command: `java -jar pikt.jar createscheme=name`  
 This will create a `.properties` file in the same folder as the JAR file. If you want to pick another location use an absolute path instead.
 
-3) Create a white-filled **image** with any editor you like. I personally use Photoshop, but any tool that allows you to zoom in enough will be good.  
-A 5x5 PNG image will fit for now.
+3) Create a very small (i.e. 5x5 px) white-filled **image** with any editor you like. I personally use Photoshop, but any tool that allows you to zoom in enough will be good.  
 
 
 ***
