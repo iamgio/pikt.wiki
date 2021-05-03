@@ -1,10 +1,10 @@
-1) **Download** pikt.jar from the [releases](https://github.com/iAmGio/pikt/releases) section and put it anywhere. Make sure Java 8 or above is installed.
+1) **Download** pikt.jar from the [releases](https://github.com/iAmGio/pikt/releases) section or build it yourself and put the JAR file anywhere. Make sure Java 8 or above is installed.
 
 2) Generate a **color scheme** with default values. This operation is optional, however using an external scheme is always preferred over using the internal one as some values may change from version to version.  
 In order to generate a scheme run the following command: `java -jar pikt.jar createscheme=name`  
 This will create a `.properties` file in the same folder as the JAR file. If you want to pick another location use an absolute path instead.
 
-3) Create a white-filled **image** with any editor you want. I personally use Photoshop, but any tool that allows you to zoom in enough will be good.  
+3) Create a white-filled **image** with any editor you like. I personally use Photoshop, but any tool that allows you to zoom in enough will be good.  
 A 5x5 PNG image will fit for now.
 
 
