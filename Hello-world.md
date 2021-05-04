@@ -10,3 +10,12 @@ Let's analyze this code:
 5. The darker magenta pixel defines a method call (`methodcall`). It is not required to be on a new line;
 6. The lighter magenta-colored pixel next to it refers to the method name (`stdlib.print`).
 7. The orange-ish pixel we defined before is now used as an argument for the `print` method. Remember that methods only take variables as arguments so that every pixel in the sequence is interpreted as a standalone argument pointing to a defined value.
+
+By running Pikt with this image as source and with the `-printoutput` argument set, we can see the generated Kotlin code:
+```kotlin
+var `FFB400`="Hello world!"
+print(`FFB400`())
+```
+You might notice the weird parenthesis after the argument, that's because Pikt is not able to check at compile time whether a pixel represents a variable or a method, so it treats it as a method call, changing the behavior of the `invoke()` operator from within the stdlib, so that a variable just returns itself when called.
+
+Running the generated executable (or interpreting via `-Dinterpret=jvm`) successfully prints `Hello world!` out.
