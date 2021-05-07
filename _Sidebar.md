@@ -5,4 +5,4 @@
 - [Numbers](https://github.com/iAmGio/pikt/wiki/Numbers)
 
 # Samples breakdown
-- [Tree](https://github.com/iAmGio/pikt/wiki/Tree-breakdown)
+- [Tree](https://github.com/iAmGio/pikt/wiki/Tree:-breakdown)
