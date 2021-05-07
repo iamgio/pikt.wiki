@@ -1,5 +1,8 @@
-# Pages
+# Guide
 - [Getting started](https://github.com/iAmGio/pikt/wiki/Getting-started)
 - [Exporting schemes](https://github.com/iAmGio/pikt/wiki/Exporting-schemes)
 - [Hello world](https://github.com/iAmGio/pikt/wiki/Hello-world)
 - [Numbers](https://github.com/iAmGio/pikt/wiki/Numbers)
+
+# Samples breakdown
+- [Tree](https://github.com/iAmGio/pikt/wiki/Tree-breakdown)
