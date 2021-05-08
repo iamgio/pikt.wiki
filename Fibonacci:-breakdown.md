@@ -1,0 +1,17 @@
+![Fibonacci](https://i.imgur.com/7mUkMm1.png)
+
+This sample prints the first 20 numbers of the Fibonacci sequence and relies on a custom scheme. Its behavior looks unclear, so let's run the `-standardize` command to adapt it to the default color scheme:
+
+![Fib-Standardized](https://i.imgur.com/JoTBMZn.png)
+
+It is still confusing, but decompacting it into blocks leads us to this:
+
+![Fib-1](https://i.imgur.com/4PpeZrf.png)
+
+It's better, now let's change variables colors to help us distinguish them:
+
+![Fib-2](https://i.imgur.com/ghaeYJA.png)
+
+At this point, its explanation is simple:
+
+![Fib-explanation](https://i.imgur.com/8HN6NkJ.png)
