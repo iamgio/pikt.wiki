@@ -14,4 +14,4 @@ It's better, now let's change variables colors to help us distinguish them:
 
 At this point, its explanation is simple:
 
-![Fib-explanation](https://i.imgur.com/8HN6NkJ.png)
+![Fib-explanation](https://i.imgur.com/GZNw5oN.png)
