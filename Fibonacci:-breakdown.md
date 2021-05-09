@@ -4,9 +4,11 @@ This sample prints the first 20 numbers of the Fibonacci sequence and relies on 
 
 ![Fib-Standardized](https://i.imgur.com/JoTBMZn.png)
 
-It is still confusing, but decompacting it into blocks leads us to this:
+It is still confusing, but decompacting it into blocks via `-decompact` leads us to this:
 
 ![Fib-1](https://i.imgur.com/4PpeZrf.png)
+
+> **Tip**: `-standardecompact` runs `-standardized` and `-decompact` at the same time.
 
 It's better, now let's change variables colors to help us distinguish them:
 
