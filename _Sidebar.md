@@ -7,3 +7,4 @@
 # Samples breakdown
 - [Tree](https://github.com/iAmGio/pikt/wiki/Tree:-breakdown)
 - [Fibonacci](https://github.com/iAmGio/pikt/wiki/Fibonacci:-breakdown)
+- [Prime numbers](https://github.com/iAmGio/pikt/wiki/Prime-numbers:-breakdown)
