@@ -38,7 +38,7 @@ If both are present interpretation will run first.
 
 Complete command with all properties set:
 ```
-java -Dsource=your_image.png -Dout=out -Dcolors=your_scheme.properties -Dtargets=... -Dinterpret=... -Djvmcompiler=... -Dnativecompiler=... -jar pikt.jar
+java -Dsource=your_image.png -Dout=out -Dcolors=your_scheme -Dtargets=... -Dinterpret=... -Djvmcompiler=... -Dnativecompiler=... -jar pikt.jar
 ``` 
 
 Note that the native compiler will take up some time to download its dependencies on the first run.
