@@ -12,7 +12,7 @@ This will create a `.properties` file in the same folder as the JAR file. If you
 
 To check if you have done everything right until now run Pikt with the following command:  
 ```
-java -Dsource=your_image.png -Dcolors=your_scheme.properties -jar pikt.jar -printoutput -nocompile
+java -Dsource=your_image.png -Dcolors=your_scheme -jar pikt.jar -printoutput -nocompile
 ```  
 This should print an empty output, which is normal since your source image is blank.
 
