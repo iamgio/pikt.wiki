@@ -2,7 +2,8 @@
 
 2) Generate a **color scheme** with default values. This operation is optional, however using an external scheme is always preferred over using the internal one as some values may change from version to version.  
 In order to generate a scheme run the following command: `java -jar pikt.jar -createscheme=name`  
-This will create a `.properties` file in the same folder as the JAR file. If you want to pick another location use an absolute path instead.
+This will create a `.properties` file in the same folder as the JAR file. If you want to pick another location use an absolute path instead.  
+The downloadable zip file already contains a scheme called `colors`.
 
 3) Create a very small (i.e. 5x5 px) white-filled **image** with any editor you like. I personally use Photoshop, but any tool that allows you to zoom in enough will be good.  
 
@@ -20,7 +21,8 @@ This should print an empty output, which is normal since your source image is bl
 ***
 
 
-4) Download the [**Kotlin compiler**](https://kotlinlang.org/docs/command-line.html) and extract it anywhere. Pikt supports compilation on both the JVM and native compiler and interpretation only on the JVM.
+4) Download the [**Kotlin compiler**](https://kotlinlang.org/docs/command-line.html) and extract it anywhere. Pikt supports compilation on both the JVM and native compiler and interpretation only on the JVM.  
+The downloadable zip file already comes with the JVM compiler.
 
 5) Choose whether the JVM or the native compiler (or both) should be used. Declare these properties (before the `-jar`) depending on the compiler you are willing to use:  
 * `-Djvmcompiler=jvm_kotlin_compiler_path/kotlinc/bin/kotlinc` (+ `.bat` on Windows)
