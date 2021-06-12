@@ -5,3 +5,5 @@ All you need to do is running Pikt with the `-exportscheme=name` command, where 
 ![Scheme](https://i.imgur.com/V1siSGl.png)
 
 In case a property has two or more colors (e.g. `whitespace=FFFFFF,D6B4B4`) a sequence of slightly overlapping circles will be displayed before the property name.
+
+The downloadable zip file already comes with an exported palette of the default scheme.
