@@ -21,7 +21,7 @@ This should print an empty output, which is normal since your source image is bl
 ***
 
 
-4) Download the [**Kotlin compiler**](https://kotlinlang.org/docs/command-line.html) and extract it anywhere. Pikt supports compilation on both the JVM and native compiler and interpretation only on the JVM.  
+4) Download the [**Kotlin compiler**](https://kotlinlang.org/docs/command-line.html) via the `-downloadcompiler=type[,version]` command (`type` can be either `jvm`, `windows`, `macos` or `linux`, `version` defaults to `1.5.10`) and extract it anywhere. Pikt supports compilation on both the JVM and native compiler and interpretation only on the JVM.  
 The downloadable zip file already comes with the JVM compiler.
 
 5) Choose whether the JVM or the native compiler (or both) should be used. Declare these properties (before the `-jar`) depending on the compiler you are willing to use:  
