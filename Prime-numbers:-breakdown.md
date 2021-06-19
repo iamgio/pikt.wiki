@@ -8,3 +8,5 @@ Running the `-standardecompact` command (with the correct [color scheme](https:/
 Explanation:
 
 ![Primes_2](https://i.imgur.com/FV2Y942.png)
+
+> Since 19/06/2021 `variable.define` is included in `variable.set`. The scheme was updated so that `variable.set` includes both colors.
