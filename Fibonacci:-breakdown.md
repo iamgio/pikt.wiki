@@ -17,3 +17,5 @@ It's better, now let's change variables colors to help us distinguish them:
 At this point, its explanation is simple:
 
 ![Fib-explanation](https://i.imgur.com/GZNw5oN.png)
+
+> Since 19/06/2021 `variable.define` is included in `variable.set`. The scheme was updated so that `variable.set` includes both colors.
