@@ -10,7 +10,7 @@ Operations can also be chained. Let's subtract 6 from the previous result via `o
 
 ![Subtraction](https://i.imgur.com/GDOqZuH.png)
 
-Operators work on other data as well, such as variables. Here we define a variable (brown) whose value is added to another (orange):  
+Operators work with other data as well, such as variables. Here we define a variable (brown) whose value is added to another (orange):  
 
 ![Sum with variables](https://i.imgur.com/JgqCelW.png)
 
