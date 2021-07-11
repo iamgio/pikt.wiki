@@ -9,4 +9,6 @@ That can be compacted as:
 
 ![Tree-2](https://i.imgur.com/hnNStnc.png)
 
-Which is extremely similar to the [Hello world](https://github.com/iAmGio/pikt/wiki/Hello-world) example: the red pixel defines a variable whose ID is that desaturated pixel next to it, and value is _"A tree!"_ built by grayscale pixels. The darker magenta pixel calls a method, which happens to be `print` because of the lighter magenta pixel next, whose argument is the variable we had defined earlier.
+Which is extremely similar to the [Hello world](https://github.com/iAmGio/pikt/wiki/Hello-world) example: the red pixel defines a variable whose ID is that desaturated pixel next to it, and value is _"A tree!"_ built by grayscale pixels. The darker magenta pixel calls a function, which happens to be `print` because of the lighter magenta pixel next, whose argument is the variable we had defined earlier.
+
+> Note that this example uses the `print` function, while since 25/06/2021 it is suggested to use the Print statement.
