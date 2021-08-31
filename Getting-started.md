@@ -1,4 +1,4 @@
-1) **Download** the use-ready [Pikt archive](https://nightly.link/iAmGio/pikt/workflows/maven/master/pikt.zip) and unzip it anywhere.
+1) **Download** the [Pikt archive](https://nightly.link/iAmGio/pikt/workflows/maven/master/pikt.zip) and unzip it anywhere.
 
 2) Extract the `kotlinc` folder out of the bundled Kotlin compiler anywhere.
 
