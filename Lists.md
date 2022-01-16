@@ -12,3 +12,10 @@ New elements can be added later by calling the `std.addToList(list, items...)` f
 ![](https://i.imgur.com/vN59ynd.png)
 
 The inverse is given by `std.removeFromList(list, items...)`.
+
+## Range
+The `std.range(start, end)` function can be really handy, especially when working with for loops, as it generates a list of integers from `start` up to (or down to) `end`, both inclusive.  
+In this example `start` is 0 and `end` is 10, so that `[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]` is generated.
+
+
+![](https://i.imgur.com/IFhhdrV.png)
