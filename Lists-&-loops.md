@@ -19,3 +19,20 @@ In this example `start` is 0 and `end` is 10, so that `[0, 1, 2, 3, 4, 5, 6, 7, 
 
 
 ![](https://i.imgur.com/IFhhdrV.png)
+
+## For-each
+For-each is the only type of loop supported by the language. Its syntax is:  
+`foreach <list> <block>`, where `<block>` is a block of code with an optional argument, that starts with `lambda.open` and ends with `lambda.close`.
+
+The following piece of code prints each element of a list:  
+```
+foreach <list> lambda.open <argument>
+    print <argument>
+lambda.close
+```
+
+Given that the list is the blue one from the _Range_ example, this is is what the previous pseudocode looks like in Pikt:
+
+![](https://i.imgur.com/zs2jd5V.png)
+
+The orange pixel is our argument, which goes from 0 to 10 (the contents of the list), and gets printed out.
