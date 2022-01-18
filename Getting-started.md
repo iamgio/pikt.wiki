@@ -4,4 +4,4 @@
 
 3) Create a very small (i.e. 5x5 px) white-filled image with any editor you like. I personally use Photoshop, but any tool that allows you to zoom enough in will be good.
 
-4) Test if everything is set: run `java -Dsource=<your_image.png> -Dcolors=colors -Dtargets=jvm -Djvmcompiler=<path_to_kotlinc>/bin/kotlinc -jar pikt.jar`. This should compile a JAR executable into the `out/` folder that, since your image is empty, will do nothing. Also, remember to append `.bat` to `kotlinc` if you are using Windows. `-Dcolors` defines the `.properties` color scheme your Pikt program uses that, in this case, is the default one.
+4) Test if everything is set: run `java -Dsource=<your_image.png> -Dcolors=colors -Dtargets=jvm -Djvmcompiler=<path_to_kotlinc>/bin/kotlinc -jar pikt.jar`. This should compile a JAR executable into the `out/` folder that, since your image is empty, will do nothing. Also, remember to append `.bat` to `kotlinc` if you are using Windows. `-Dcolors` points to the `.properties` color scheme that your program uses; is the default one in this case.
