@@ -1,28 +1,28 @@
-Lists are a way to collect elements into a single place. In Pikt, an empty list can be created by calling the `std.listOf` function:
+Lists are a way to collect elements into a single place. In Pikt, an empty list can be created by calling the `std.listOf(items...)` ![](https://via.placeholder.com/16/DCFF64/000000?text=+) function:
 
 ![](https://i.imgur.com/mr1Q0ZV.png)
 
-Now this blue variable holds a list with zero elements. Additional initial elements can be passed as arguments.  
+Now this blue ![](https://via.placeholder.com/16/3851F5/000000?text=+) variable holds a list with zero elements. Additional initial elements can be passed as arguments.  
 In the following example the list contains a 0 and a 1:
 
 ![](https://i.imgur.com/VTWFS0b.png)
 
-New elements can be added later by calling the `std.addToList(list, items...)` function (keep in mind that the magenta pixel in the bottom left corner is a `funcall`):
+New elements can be added later by calling the `std.addToList(list, items...)` ![](https://via.placeholder.com/16/C5E55A/000000?text=+) function (keep in mind that the magenta pixel in the bottom left corner is a `funcall` ![](https://via.placeholder.com/16/FF00FF/000000?text=+)):
 
 ![](https://i.imgur.com/vN59ynd.png)
 
-The inverse is given by `std.removeFromList(list, items...)`.
+The inverse is given by `std.removeFromList(list, items...)` ![](https://via.placeholder.com/16/AFCC50/000000?text=+).
 
 ## Range
-The `std.range(start, end)` function can be really handy, especially when working with for loops, as it generates a list of integers from `start` up to (or down to) `end`, both inclusive.  
+The `std.range(start, end)` ![](https://via.placeholder.com/16/C5F22D/000000?text=+) function can be really handy, especially when working with for loops, as it generates a list of integers from `start` up to (or down to) `end`, both inclusive.  
 In this example `start` is 0 and `end` is 10, so that `[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]` is generated.
 
 
 ![](https://i.imgur.com/IFhhdrV.png)
 
 ## For-each
-For-each is the only type of loop supported by the language. Its syntax is:  
-`foreach <list> <block>`, where `<block>` is a block of code with an optional argument, that starts with `lambda.open` and ends with `lambda.close`.
+For-each ![](https://via.placeholder.com/16/A0FF00/000000?text=+) is the only type of loop supported by the language. Its syntax is:  
+`foreach <list> <block>`, where `<block>` is a block of code with an optional argument, that starts with `lambda.open` ![](https://via.placeholder.com/16/C832C8/000000?text=+) and ends with `lambda.close` ![](https://via.placeholder.com/16/802080/000000?text=+).
 
 The following piece of code prints each element of a list:  
 ```
@@ -31,8 +31,8 @@ foreach <list> lambda.open <argument>
 lambda.close
 ```
 
-Given that the list is the blue one from the _Range_ example, this is is what the previous pseudocode looks like in Pikt:
+Given that the list is the blue ![](https://via.placeholder.com/16/3851F5/000000?text=+) one from the _Range_ example, this is is what the previous pseudocode looks like in Pikt:
 
 ![](https://i.imgur.com/zs2jd5V.png)
 
-The orange pixel is our argument, which goes from 0 to 10 (the contents of the list), and gets printed out.
+The orange ![](https://via.placeholder.com/16/F19B38/000000?text=+) pixel is our argument, which goes from 0 to 10 (the contents of the list), and gets printed out.
