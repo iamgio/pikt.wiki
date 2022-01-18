@@ -4,6 +4,7 @@
 - [Hello world](https://github.com/iAmGio/pikt/wiki/Hello-world)
 - [Numbers](https://github.com/iAmGio/pikt/wiki/Numbers)
 - [Lists & loops](https://github.com/iAmGio/pikt/wiki/Lists-&-loops)
+- [If & else](https://github.com/iAmGio/pikt/wiki/If-&-else)
 
 # Samples breakdown
 - [Tree](https://github.com/iAmGio/pikt/wiki/Tree:-breakdown)
