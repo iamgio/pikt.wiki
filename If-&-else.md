@@ -56,6 +56,6 @@ if (my_var == 1) {
 }
 ```
 
-Pikt:
+Pikt (remember that `false` is represented by `bool.false` ![](https://via.placeholder.com/16/C83232/000000?text=+)):
 
 ![](https://i.imgur.com/6EJWLIv.png)
