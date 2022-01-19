@@ -16,7 +16,7 @@ It can be either a single action, such as a print, a function call or a variable
 
 Pseudocode:
 ```js
-if(true) {
+if (true) {
     print("OK")
 } else {
     print("NO")
@@ -41,3 +41,21 @@ Pikt offers a standard set of logical and relational operators to build boolean 
 - ![](https://via.placeholder.com/16/B400C8/000000?text=+) `op.greater_or_equals` (`>=`)
 - ![](https://via.placeholder.com/16/6400C8/000000?text=+) `op.less` (`<`)
 - ![](https://via.placeholder.com/16/5000C8/000000?text=+) `op.less_or_equals` (`>=`)
+
+Like many programming languages, operators must be put between two values.
+
+### Example
+
+Pseudocode:
+```js
+var my_var = 1
+if (my_var == 1) {
+    print("OK")
+} else if (true && false) {
+    print("NO")
+}
+```
+
+Pikt:
+
+![](https://i.imgur.com/6EJWLIv.png)
