@@ -23,4 +23,18 @@ Keep in mind that each parameter is a single pixel, therefore we must store "ABC
 ![](https://i.imgur.com/808ShnV.png)
 
 ## Return value
-WIP...
+Functions can return values. To do so, store the value inside a variable and then use a `funcall` ![](https://via.placeholder.com/16/FF00FF/000000?text=+) on it.
+
+Pseudocode:
+```js
+function func() {
+    var value = "ABC"
+    return value
+}
+
+print(func())
+```
+
+Pikt:
+
+![](https://i.imgur.com/Vk9Ma1V.png)
