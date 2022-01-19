@@ -10,8 +10,16 @@ Now let's make the function print ![](https://via.placeholder.com/16/FF65FF/0000
 
 The output is `ABC` as expected.
 
-## Parameters
+## Arguments
 
-WIP...
+Every pixel between `lambda.open` ![](https://via.placeholder.com/16/C832C8/000000?text=+) and the first instruction of the block is read as a function argument.  
+Let's try editing the previous function so that the printed value comes from an argument ![](https://via.placeholder.com/16/FF9630/000000?text=+):
+
+![](https://i.imgur.com/0BmonkM.png)
+
+Now let's call the function with "ABC" as a parameter. Keep in mind that each parameter is a single pixel, therefore we must store "ABC" into a temporary variable ![](https://via.placeholder.com/16/00B566/000000?text=+):
+
+![](https://i.imgur.com/808ShnV.png)
 
 ## Return value
+WIP...
