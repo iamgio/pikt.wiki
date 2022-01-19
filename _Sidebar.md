@@ -5,6 +5,8 @@
 - [Numbers](https://github.com/iAmGio/pikt/wiki/Numbers)
 - [Lists & loops](https://github.com/iAmGio/pikt/wiki/Lists-&-loops)
 - [If & else](https://github.com/iAmGio/pikt/wiki/If-&-else)
+- [Functions](https://github.com/iAmGio/pikt/wiki/Functions)
+- [Structs](https://github.com/iAmGio/pikt/wiki/Structs)
 
 # Samples breakdown
 - [Tree](https://github.com/iAmGio/pikt/wiki/Tree:-breakdown)
