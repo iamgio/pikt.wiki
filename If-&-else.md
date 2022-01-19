@@ -23,7 +23,7 @@ if(true) {
 }
 ```
 
-Pikt:
+Pikt (remember that `true` is represented by `bool.true` ![](https://via.placeholder.com/16/32C832/000000?text=+)):
 
 ![](https://i.imgur.com/fhOtwvk.png)
 
@@ -31,5 +31,13 @@ But, since `print` is a single action, we can remove `lambda.open` ![](https://v
 
 ![](https://i.imgur.com/oombu8l.png)
 
-## Logical operators
-WIP...
+## Logical and relational operators
+Pikt offers a standard set of logical and relational operators to build boolean expressions:
+- ![](https://via.placeholder.com/16/96C800/000000?text=+) `op.and` (`&&`)
+- ![](https://via.placeholder.com/16/C85000/000000?text=+) `op.or` (`||`)
+- ![](https://via.placeholder.com/16/00C8C8/000000?text=+) `op.equality` (`==`)
+- ![](https://via.placeholder.com/16/004646/000000?text=+) `op.inequality` (`!=`)
+- ![](https://via.placeholder.com/16/C800C8/000000?text=+) `op.greater` (`>`)
+- ![](https://via.placeholder.com/16/B400C8/000000?text=+) `op.greater_or_equals` (`>=`)
+- ![](https://via.placeholder.com/16/6400C8/000000?text=+) `op.less` (`<`)
+- ![](https://via.placeholder.com/16/5000C8/000000?text=+) `op.less_or_equals` (`>=`)
