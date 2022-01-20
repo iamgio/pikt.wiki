@@ -1,7 +1,7 @@
 Structs are a nice and tidy way to store data.
 They can be declared by using `struct` ![](https://via.placeholder.com/16/FFAF00/000000?text=+), followed by the ID/name of your structure. Every pixel that comes after that is a struct argument (or field, if you are familiar with OOP).
 
-In this example we declare a struct identified by a blue pixel ![](https://via.placeholder.com/16/3600ff/000000?text=+) with two fields ![](https://via.placeholder.com/16/ff6c00/000000?text=+).
+In this example we declare a struct identified by a blue pixel ![](https://via.placeholder.com/16/3600ff/000000?text=+) with two fields ![](https://via.placeholder.com/16/30ff00/000000?text=+) ![](https://via.placeholder.com/16/ff6c00/000000?text=+).
 
 ![](https://i.imgur.com/cGO2TLa.png)
 
