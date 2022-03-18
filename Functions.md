@@ -1,4 +1,4 @@
-In Pikt, functions are essentially variables, with a block as its value, which starts with `lambda.open` ![](https://via.placeholder.com/16/C832C8/000000?text=+), ends with `lambda.close` ![](https://via.placeholder.com/16/802080/000000?text=+) and contains the instructions that should be executed.
+In Pikt, functions are essentially variables, with a block as their value, which starts with `lambda.open` ![](https://via.placeholder.com/16/C832C8/000000?text=+), ends with `lambda.close` ![](https://via.placeholder.com/16/802080/000000?text=+) and contains the instructions that should be executed.
 
 This is what an empty function looks like:
 
