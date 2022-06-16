@@ -3,9 +3,9 @@ Let's try our tool out by creating a simple 'Hello world!' program.
 ![Hello world](https://i.imgur.com/ImAO0W6.png)
 
 Let's analyze this code:
-1. The first red pixel calls a '**set variable**' statement (`variable.set` ![](https://via.placeholder.com/16/FF0000/000000?text=+));
+1. The first red pixel calls a '**set variable**' statement (`variable.set` ![](https://via.placeholder.com/16/FF0000/000000.png?text=+));
 
-2. The pixel right next to it defines the variable ID (or name if you prefer). From now on, this orange-ish ![](https://via.placeholder.com/16/F5B73F/000000?text=+) color refers to this variable;
+2. The pixel right next to it defines the variable ID (or name if you prefer). From now on, this orange-ish ![](https://via.placeholder.com/16/F5B73F/000000.png?text=+) color refers to this variable;
 
 
 3. The pixels that follow represent the value of the variable. In this case the variable is a string, therefore we are using characters in order to define its content. In Pikt, characters are the only non-customizable parts and are represented by **grayscale pixels**.  
@@ -21,7 +21,7 @@ Also remember that Pikt treats the image as a linear sequence of pixels and igno
 
 4. The white pixels match a `whitespace` and are skipped;
 
-5. The magenta pixel defines a print statement (`print` ![](https://via.placeholder.com/16/ED6FF8/000000?text=+)) that takes an expression as an argument, which happens to be the orange-ish pixel we had defined earlier. You can also use the print statement with the string directly as an argument, but we declared a variable for demonstration purposes.
+5. The magenta pixel defines a print statement (`print` ![](https://via.placeholder.com/16/ED6FF8/000000.png?text=+)) that takes an expression as an argument, which happens to be the orange-ish pixel we had defined earlier. You can also use the print statement with the string directly as an argument, but we declared a variable for demonstration purposes.
 
 By running Pikt with this image as source and with the `-printoutput` argument set, we can see the generated Kotlin code:
 ```kotlin
