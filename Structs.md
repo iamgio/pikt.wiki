@@ -22,4 +22,4 @@ On the other hand, if you want to change a field's value, you can simply see the
 
 ![](https://i.imgur.com/nSAOZfA.png)
 
-Here the green field ![](https://via.placeholder.com/16/30ff00/000000.png?text=+) gets updated, so that its stored value is "A".
+Here the green field ![](https://via.placeholder.com/16/30ff00/000000.png?text=+) gets updated, so that its stored value is "A" ![](https://via.placeholder.com/16/414141/000000.png?text=+).
