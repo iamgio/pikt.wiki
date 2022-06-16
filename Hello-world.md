@@ -9,7 +9,7 @@ Let's analyze this code:
 
 
 3. The pixels that follow represent the value of the variable. In this case the variable is a string, therefore we are using characters in order to define its content. In Pikt, characters are the only non-customizable parts and are represented by **grayscale pixels**.  
-For example "A" (ASCII 65) can be used in Pikt as a `rgb(65, 65, 65)` pixel. ASCII values can be found in an [ASCII table](http://www.asciitable.com/) but Pikt also offers the `-strconvert=<string>` command:  
+For example "A" (ASCII 65) can be used in Pikt as a `rgb(65, 65, 65)` ![](https://via.placeholder.com/16/414141/000000.png?text=+) pixel. ASCII values can be found in an [ASCII table](http://www.asciitable.com/) but Pikt also offers the `-strconvert=<string>` command:  
 `java -jar pikt.jar -strconvert="Hello world!"` prints the following:
 ```
 RGB:  72  101  108  108  111  32  87  111  114  108  100  33  
