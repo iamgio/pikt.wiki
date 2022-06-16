@@ -18,7 +18,7 @@ The following expression accesses the green field ![](https://via.placeholder.co
 
 ![](https://i.imgur.com/IkrWwUd.png)
 
-On the other hand, if you want to change a field's value, you can simply see the whole 'struct _dot_ field' expression as a single variable, so that you can use `variable.set` ![](https://via.placeholder.com/16/FF0000/000000.png?text=+) on it:
+On the other hand, if you want to change a field's value, you can simply see the whole 'struct ![](https://via.placeholder.com/16/72f0ff/000000.png?text=+) _dot_ ![](https://via.placeholder.com/16/00B000/000000.png?text=+) field ![](https://via.placeholder.com/16/30ff00/000000.png?text=+)' expression as a single variable, so that you can use `variable.set` ![](https://via.placeholder.com/16/FF0000/000000.png?text=+) on it:
 
 ![](https://i.imgur.com/nSAOZfA.png)
 
