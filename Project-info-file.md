@@ -19,4 +19,4 @@ commands:
 
 In short, `properties` contains all the parameters that are passed with the `-D` prefix, while `commands` feature all the supported arguments. Additional properties and arguments passed by command-line override these settings.
 
-A project file is loaded by Pikt by passing the `-Dproject="my_file"` (without the `.yml` extension).
+A project file is loaded by Pikt by passing the `-Dproject=my_file` (without the `.yml` extension).
