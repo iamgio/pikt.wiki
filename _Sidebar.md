@@ -11,5 +11,6 @@
 
 # Samples breakdown
 - [Tree](https://github.com/iAmGio/pikt/wiki/Tree-breakdown)
+- [String reverser](https://github.com/iAmGio/pikt/wiki/String-reverser-breakdown)
 - [Fibonacci](https://github.com/iAmGio/pikt/wiki/Fibonacci-breakdown)
 - [Prime numbers](https://github.com/iAmGio/pikt/wiki/Prime-numbers-breakdown)
