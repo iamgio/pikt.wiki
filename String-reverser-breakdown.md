@@ -31,4 +31,4 @@ Again, the black pixel ![](https://via.placeholder.com/16/000000/000000.png?text
 6. `lambda.close` ![](https://via.placeholder.com/16/802080/000000.png?text=+) closes the for-each block.
 
 
-7. Print ![](https://via.placeholder.com/16/ff65ff/000000.png?text=+) is called on the output value ![](https://via.placeholder.com/16/ffd674/000000.png?text=+).
+7. Print ![](https://via.placeholder.com/16/ff65ff/000000.png?text=+) is called on the output value ![](https://via.placeholder.com/16/ffd674/000000.png?text=+). `desreveR` is the output.
