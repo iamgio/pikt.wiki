@@ -27,7 +27,18 @@ It can be either `first` (default), `last` or `random`;
 to do
 
 # Standardize
-Command: `-standardize`
+**Command:** `-standardize`
+
+**Description:**  
+Creates a copy of the source image (that relies on a custom scheme) and adapts it to the default scheme.
+
+**Properties needed:**
+- `source`: image to recolorize;
+- `colors`: custom scheme used by the source image;
+- `lib` (optional): library files used.
+
+**Example:**  
+to do
 
 # Compact
 Command: `-compact[=size]
