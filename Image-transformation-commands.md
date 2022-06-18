@@ -5,7 +5,7 @@ This page is work in progress!
 - [Standardize](#Standardize)
 - [Compact](#Compact)
 - [Decompact](#Decompact)
-- [Standardize + decompact](#Standardize-+-decompact)
+- [Standardize + decompact](#Standardize--decompact)
 - [Mask](#Mask)
 
 **Note:** all of the commands below produce an image output which, by default, is named after the source image followed by a tag.  
@@ -61,11 +61,12 @@ The argument is defined via `w?h?`, where both `w`and `h` are optional (in case 
 to do
 
 # Decompact
-Command: `-decompact`
+**Command:** `-decompact`
 
 # Standardize + decompact
-Command: `-standardecompact`  
-Runs `-standardize` and `-decompact`.
+**Command:** `-standardecompact`  
+
+**Description:** Runs `-standardize` and `-decompact`.
 
 # Mask
-Command: `-mask=<mask path>`
+**Command:** `-mask=<mask path>`
