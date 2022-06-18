@@ -8,6 +8,9 @@ This page is work in progress!
 - [Standardize + decompact](#Standardize-+-decompact)
 - [Mask](#Mask)
 
+**Note:** all of the commands below produce an image output which, by default, is named after the source image followed by a tag.  
+The output file can be manually set to any file by using `-imgoutput=path`, which can also be used to chain two or more of the following commands.
+
 # Recolorize
 **Command:** `-recolorize[=method]`
 
@@ -41,7 +44,21 @@ Creates a copy of the source image (that relies on a custom scheme) and adapts i
 to do
 
 # Compact
-Command: `-compact[=size]
+**Command:** `-compact[=size]`
+
+**Description:**  
+Creates a copy of the source image where pixels are one next to another, except for line breaks, without any whitespace between them.
+
+**Arguments:**
+- `size`: if not specified, the program will pick a proper size that minimizes whitespaces.  
+The argument is defined via `w?h?`, where both `w`and `h` are optional (in case one is missing, it will be calculated the same way as before) (e.g. `w10h5` = 10x5, `w10` = 10x_auto_, `h5` = _auto_x5);
+
+**Properties needed:**
+- `source`: image to compact;
+- `colors`: scheme used, only needed to detect whitespaces;
+
+**Example:**  
+to do
 
 # Decompact
 Command: `-decompact`
