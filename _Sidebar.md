@@ -9,6 +9,9 @@
 - [Functions](https://github.com/iAmGio/pikt/wiki/Functions)
 - [Structs](https://github.com/iAmGio/pikt/wiki/Structs)
 
+# Commands
+- [Image transformation](https://github.com/iAmGio/pikt/wiki/Image-transformation-commands)
+
 # Samples breakdown
 - [Tree](https://github.com/iAmGio/pikt/wiki/Tree-breakdown)
 - [String reverser](https://github.com/iAmGio/pikt/wiki/String-reverser-breakdown)
