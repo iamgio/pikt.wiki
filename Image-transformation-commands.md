@@ -9,7 +9,22 @@ This page is work in progress!
 - [Mask](#Mask)
 
 # Recolorize
-Command: `-recolorize[=method]`
+**Command:** `-recolorize[=method]`
+
+**Description:**  
+Creates a copy of the source image (that relies on the default scheme) and adapts it to a custom scheme.
+
+**Arguments:**
+- `method`: defines what color should be used in case some properties have more than one color (e.g. `whitespace=FFFFFF,FF0000`).  
+It can be either `first` (default), `last` or `random`;
+
+**Properties needed:**
+- `source`: image to recolorize;
+- `colors`: custom scheme that should be applied;
+- `lib` (optional): library files used.
+
+**Example:**  
+to do
 
 # Standardize
 Command: `-standardize`
@@ -21,7 +36,7 @@ Command: `-compact[=size]
 Command: `-decompact`
 
 # Standardize + decompact
-Command: `-standardecompact`
+Command: `-standardecompact`  
 Runs `-standardize` and `-decompact`.
 
 # Mask
