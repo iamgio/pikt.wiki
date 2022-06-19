@@ -50,8 +50,9 @@ to do
 Creates a copy of the source image where pixels are one next to another, except for line breaks, without any whitespace between them.
 
 **Arguments:**
-- `size`: if not specified, the program will pick a proper size that minimizes whitespaces.  
-The argument is defined via `w?h?`, where both `w`and `h` are optional (in case one is missing, it will be calculated the same way as before) (e.g. `w10h5` = 10x5, `w10` = 10x_auto_, `h5` = _auto_x5);
+- `size`: size (in pixels) of the output image. If not specified, the program will pick a proper size that minimizes whitespaces.  
+The argument is defined via `w?h?`, where both `w` and `h` are optional (in case one is missing, it will be calculated the same way as before)  
+For example: `w10h5` = 10 x 5, `w10` = 10 x _auto_, `h5` = _auto_ x 5);
 
 **Properties needed:**
 - `source`: image to compact;
