@@ -6,4 +6,6 @@
 
 4) Test if everything is set: run  
 `java -Dsource=<your_image.png> -Dcolors=colors -Dtargets=jvm -Djvmcompiler=<path_to_kotlinc>/bin/kotlinc -jar pikt.jar`  
-This should compile a JAR executable into the `out/` folder that, since your image is empty, will do nothing. Also, remember to append `.bat` to `kotlinc` if you are using Windows. `-Dcolors` points to the `.properties` color scheme that your program uses, which is the default one in this case.
+This should compile a JAR executable into the `out/` folder that, since your image is empty, will do nothing.  
+Also, remember to append `.bat` to `kotlinc` if you are using Windows.  
+`-Dcolors` points to the `.properties` color scheme that your program uses, which is the default one in this case.
