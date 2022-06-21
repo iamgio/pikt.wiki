@@ -6,6 +6,7 @@ This page is work in progress!
 - [Compact](#Compact)
 - [Decompact](#Decompact)
 - [Standardize + decompact](#Standardize--decompact)
+- [Color swap](#Color-swap)
 - [Mask](#Mask)
 
 **Note:** all of the commands below produce an image output which, by default, is named after the source image followed by a tag.  
@@ -68,6 +69,9 @@ to do
 **Command:** `-standardecompact`  
 
 **Description:** Runs `-standardize` and `-decompact`.
+
+# Color swap
+**Command:** `-colorswap=<swaps>`
 
 # Mask
 **Command:** `-mask=<mask path>`
