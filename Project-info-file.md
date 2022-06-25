@@ -3,6 +3,8 @@ Project info files are simple, optional, YAML configurations that contain the pr
 
 This is what an [example file](https://github.com/iAmGio/pikt/blob/master/core/src/test/resources/example-project.yml) looks like:
 ```yml
+# This is a sample project.yml file.
+
 properties:
   - source: source.png
   - output: out
@@ -14,9 +16,21 @@ commands:
   - nocompile
   - printoutput
   - interpret
-  - imageoutput: path
+
+# Tasks are optional lists of sub-projects just like above.
+# Tasks are run via -Dtask=name
+tasks:
+  - paint: # This is the task name
+      properties:
+        - colors: my_color_scheme
+      commands:
+        - imgoutput: repainted.png
+        - recolorize
 ```
 
-In short, `properties` contains all the parameters that are passed with the `-D` prefix, while `commands` feature all the supported arguments. Additional properties and arguments passed by command-line override these settings.
+In short, `properties` contains all the parameters that are passed with the `-D` prefix, while `commands` feature all the supported arguments. Both are optional. Additional properties and arguments passed by command-line override these settings.
 
-A project file is loaded by Pikt by passing the `-Dproject=my_file` (without the `.yml` extension).
+`tasks` is an optional list that stores jobs that can be easily run.
+
+A project file is loaded by Pikt by passing the `-Dproject=my_file` property (without the `.yml` extension).  
+A task can be run via `-Dtask=task_name`.
