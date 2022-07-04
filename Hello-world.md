@@ -28,6 +28,5 @@ By running Pikt with this image as source and with the `-printoutput` argument s
 var `FFB400` = "Hello world!"
 println(`FFB400`())
 ```
-You might notice the weird parenthesis after the argument, that's because Pikt is not able to check at compile time whether a pixel represents a variable or a function, so it treats it as a function call, changing the behavior of the `invoke()` operator from within the stdlib, so that a variable just returns itself when called.
 
 Running the generated executable (or interpreting via `-interpret`) successfully prints `Hello world!` out.
