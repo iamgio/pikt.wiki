@@ -65,10 +65,22 @@ to do
 # Decompact
 **Command:** `-decompact`
 
+**Description:**  
+Creates a copy of the source image with one statement per line, including empty lines that separate blocks in order to improve readability.
+
+**Properties needed:**
+- `source`: image to decompact;
+- `colors`: scheme used;
+
 # Standardize + decompact
 **Command:** `-standardecompact`  
 
 **Description:** Runs `-standardize` and `-decompact`.
+
+**Properties needed:**
+- `source`: image to standardize and decompact;
+- `colors`: custom scheme used by the source image;
+- `lib` (optional): library files used.
 
 # Color swap
 **Command:** `-colorswap=<swaps>`
