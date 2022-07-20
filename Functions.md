@@ -23,7 +23,7 @@ Keep in mind that each parameter is a single pixel, therefore we must store "ABC
 ![](https://i.imgur.com/808ShnV.png)
 
 ## Return value
-Functions can return values. To do so, store the value to a variable and then use a `funcall` ![](https://via.placeholder.com/16/FF00FF/000000.png?text=+) on it.
+Functions can return values. To do so, store the value to a variable and then use a `return` ![](https://via.placeholder.com/16/966400/000000.png?text=+) on it.
 
 Pseudocode:
 ```js
@@ -35,6 +35,6 @@ function func() {
 print(func())
 ```
 
-Pikt:
+Pikt (to be updated):
 
 ![](https://i.imgur.com/Vk9Ma1V.png)
