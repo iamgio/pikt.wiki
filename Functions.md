@@ -35,6 +35,6 @@ function func() {
 print(func())
 ```
 
-Pikt (to be updated):
+Pikt:
 
-![](https://i.imgur.com/Vk9Ma1V.png)
+![](https://i.imgur.com/i1FbZby.png)
