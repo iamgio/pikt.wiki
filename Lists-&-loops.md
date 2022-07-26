@@ -36,3 +36,11 @@ Given that the list is the blue ![](https://via.placeholder.com/16/3851F5/000000
 ![](https://i.imgur.com/zs2jd5V.png)
 
 The orange ![](https://via.placeholder.com/16/F19B38/000000.png?text=+) pixel is our argument, which goes from 0 to 10 (the contents of the list), and gets printed out.
+
+## Break
+A `break` can be performed on loops by putting two `return` ![](https://via.placeholder.com/16/966400/000000.png?text=+) statements one next to another. This will exit the loop.  
+From the previous example:
+
+![](https://i.imgur.com/uwEslnU.png)
+
+This will print only the first element in the list before breaking the for-each loop. A `break` can be inserted inside nested blocks, such as `if`.
