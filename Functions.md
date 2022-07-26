@@ -39,4 +39,4 @@ Pikt:
 
 ![](https://i.imgur.com/i1FbZby.png)
 
-A `return` statement can also come without any value if the function does not expect a returned value.
+A `return` statement can also come without any value if the function does not expect an output value.
