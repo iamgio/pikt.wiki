@@ -1,4 +1,4 @@
-Lists are a way to collect elements into a single place. In Pikt, an empty list can be created by calling the `std.listOf(items...)` ![](https://via.placeholder.com/16/DCFF64/000000.png?text=+) function:
+Lists are a way to collect elements into a single place. In Pikt, an empty list can be created by calling the `listOf(items...)` ![](https://via.placeholder.com/16/DCFF64/000000.png?text=+) function:
 
 ![](https://i.imgur.com/mr1Q0ZV.png)
 
@@ -7,16 +7,28 @@ In the following example the list contains a 0 and a 1:
 
 ![](https://i.imgur.com/VTWFS0b.png)
 
-New elements can be added later by calling the `std.addToList(list, items...)` ![](https://via.placeholder.com/16/C5E55A/000000.png?text=+) function (keep in mind that the magenta pixel in the bottom left corner is a `funcall` ![](https://via.placeholder.com/16/FF00FF/000000.png?text=+)):
+## Add/remove
+
+New elements can be added later by calling the `addToList(list, items...)` ![](https://via.placeholder.com/16/C5E55A/000000.png?text=+) function (keep in mind that the magenta pixel in the bottom left corner is a `funcall` ![](https://via.placeholder.com/16/FF00FF/000000.png?text=+)):
 
 ![](https://i.imgur.com/vN59ynd.png)
 
-The inverse is given by `std.removeFromList(list, items...)` ![](https://via.placeholder.com/16/AFCC50/000000.png?text=+).
+The inverse is given by `removeFromList(list, items...)` ![](https://via.placeholder.com/16/AFCC50/000000.png?text=+).
 
-## TODO: get/set
+## Get/set
+
+The content of a list (or string) in a certain position can be accessed via the `dot` ![](https://via.placeholder.com/16/00B000/000000.png?text=+) operator using the `<list> dot <index>` syntax, where `index` is a number, either directly used or stored in a variable.
+
+The following example stores the first element of the list (index 0 ![](https://via.placeholder.com/16/303030/000000.png?text=+)) to a variable ![](https://via.placeholder.com/16/FFBA00/000000.png?text=+):
+
+![](https://i.imgur.com/XgoPHPu.png)
+
+On the other hand, here we set the first element (previously 0 ![](https://via.placeholder.com/16/D74BFF/000000.png?text=+)) to 1 ![](https://via.placeholder.com/16/8636FF/000000.png?text=+):
+
+![](https://i.imgur.com/cvZgEBN.png)
 
 ## Range
-The `std.range(start, end)` ![](https://via.placeholder.com/16/C5F22D/000000.png?text=+) function can be really handy, especially when working with for loops, as it generates a list of integers from `start` up to (or down to) `end`, both inclusive.  
+The `range(start, end)` ![](https://via.placeholder.com/16/C5F22D/000000.png?text=+) function can be really handy, especially when working with for loops, as it generates a list of integers from `start` up to (or down to) `end`, both inclusive.  
 In this example `start` is 0 and `end` is 10, so that `[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]` is generated.
 
 
