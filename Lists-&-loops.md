@@ -27,7 +27,7 @@ On the other hand, here we set the first element (previously 0 ![](https://via.p
 
 ![](https://i.imgur.com/cvZgEBN.png)
 
-See _[Accessing fields](../Structs#accessing-fields)_ for further information about the `dot` operator.
+> See _[Accessing fields](https://github.com/iAmGio/pikt/wiki/Structs#accessing-fields)_ for further information about the `dot` operator.
 
 ## Range
 The `range(start, end)` ![](https://via.placeholder.com/16/C5F22D/000000.png?text=+) function can be really handy, especially when working with for loops, as it generates a list of integers from `start` up to (or down to) `end`, both inclusive.  
