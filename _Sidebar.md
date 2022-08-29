@@ -17,6 +17,7 @@
 - [String reverser](https://github.com/iAmGio/pikt/wiki/String-reverser-breakdown)
 - [Fibonacci](https://github.com/iAmGio/pikt/wiki/Fibonacci-breakdown)
 - [Prime numbers](https://github.com/iAmGio/pikt/wiki/Prime-numbers-breakdown)
+- [Insertion sort](https://github.com/iamgio/pikt/wiki/Insertion-sort-breakdown)
 
 # Into Pikt
 - [How does Pikt work?](https://github.com/iAmGio/pikt/wiki/How-does-Pikt-work%3F)
