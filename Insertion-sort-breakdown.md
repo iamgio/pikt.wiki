@@ -10,4 +10,8 @@ Running `-decompact`, plus some manual recolor, produces an output that has the 
 
 ![](https://i.imgur.com/oJvM03V.png)
 
-To do!
+Explanation:
+
+![](https://i.imgur.com/2cK84JE.png)
+
+See _[Lists & loops](https://github.com/iAmGio/pikt/wiki/Lists-&-loops)_ for further information.
