@@ -4,11 +4,14 @@ This page will guide you through downloading, installing and using Pikt.
 
 ...the [Pikt archive](https://nightly.link/iAmGio/pikt/workflows/maven/master/pikt.zip) and extract its content anywhere.  
 The archive contains:
-- `pikt.jar`: the executable;
-- `colors.properties`: the [default color scheme](https://github.com/iamgio/pikt/blob/master/core/src/main/resources/colors.properties);
-- `colors.png` the default color scheme as a palette image;
-- `kotlin-compiler-[version].zip`: the Kotlin compiler needed to compile/interpret sources;
-- `lib/`: external libraries, including the stdlib.
+
+| **File name**                   | **Description**                                                                                                  |
+|---------------------------------|------------------------------------------------------------------------------------------------------------------|
+| `pikt.jar`                      | The main executable                                                                                              |
+| `colors.properties`             | The [default color scheme](https://github.com/iamgio/pikt/blob/master/core/src/main/resources/colors.properties) |
+| `colors.png`                    | The default color scheme as a visual palette image                                                               |
+| `kotlin-compiler-[version].zip` | The Kotlin compiler needed to compile/interpret sources                                                          |
+| `lib`                           | External libraries, including the stdlib                                                                         |
 
 # Unzip
 
