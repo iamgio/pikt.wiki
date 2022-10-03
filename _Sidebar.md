@@ -1,5 +1,5 @@
 # Guide
-- [Getting started](https://github.com/iAmGio/pikt/wiki/Getting-started)
+- [Getting started](Getting-started)
 - [Exporting schemes](https://github.com/iAmGio/pikt/wiki/Exporting-schemes)
 - [Project info file](https://github.com/iAmGio/pikt/wiki/Project-info-file)
 - [Hello world](https://github.com/iAmGio/pikt/wiki/Hello-world)
