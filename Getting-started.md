@@ -15,7 +15,9 @@ I personally use Photoshop, but any pixel art editor will be good.
 You may also use the [Piskel](https://www.piskelapp.com) web app.
 
 4) Test if everything is set: run  
-`java -Dsource=<your_image.png> -Dcolors=colors -Dtargets=jvm -Djvmcompiler=<path_to_kotlinc>/bin/kotlinc -jar pikt.jar`  
+```
+java -Dsource=<your_image.png> -Dcolors=colors -Dtargets=jvm -Djvmcompiler=<path_to_kotlinc>/bin/kotlinc -jar pikt.jar
+```  
 This should compile a JAR executable into the `out/` folder that will do nothing since your source image is empty.  
 
 > Note: append `.bat` to the `-Djvmcompiler` property if you are on Windows.  
@@ -23,4 +25,6 @@ This should compile a JAR executable into the `out/` folder that will do nothing
 > `-Dcolors` points to the `.properties` color scheme that your program uses, which is the default one in this case.
 
 On-the-fly interpretation is also available:  
-`java -Dsource=<your_image.png> -Dcolors=colors -Djvmcompiler=<path_to_kotlinc>/bin/kotlinc -jar pikt.jar -interpret`
+```
+java -Dsource=<your_image.png> -Dcolors=colors -Djvmcompiler=<path_to_kotlinc>/bin/kotlinc -jar pikt.jar -interpret
+```
