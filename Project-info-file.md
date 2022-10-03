@@ -28,7 +28,7 @@ tasks:
         - recolorize
 ```
 
-In short, `properties` contains all the parameters that are passed with the `-D` prefix, while `commands` feature all the supported arguments. Both are optional. Additional properties and arguments passed by command-line override these settings.
+In short, `properties` contains all the parameters that are passed with the `-D` prefix, while `commands` features all the supported arguments. Both are optional. Additional properties and arguments passed via the command line override these settings.
 
 `tasks` is an optional list that stores jobs that can be easily run.
 
