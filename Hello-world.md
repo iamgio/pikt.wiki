@@ -19,7 +19,7 @@ which means the first pixel must be `rgb(72, 72, 72)`, the second is `rgb(101, 1
 Also remember that Pikt treats the image as a linear sequence of pixels and ignores their coordinates at compile time, so that you can wrap your code wherever you wish.
 
 
-4. The white pixels match a `whitespace` and are skipped;
+4. The white pixels match a `whitespace` ![](https://via.placeholder.com/16/FFFFFF/000000.png?text=+) and are skipped;
 
 5. The magenta pixel defines a print statement (`print` ![](https://via.placeholder.com/16/ED6FF8/000000.png?text=+)) that takes an expression as an argument, which happens to be the orange-ish pixel we had defined earlier. You can also use the print statement with the string directly as an argument, but we declared a variable for demonstration purposes.
 
