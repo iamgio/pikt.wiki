@@ -9,7 +9,7 @@ The archive contains:
 |---------------------------------|------------------------------------------------------------------------------------------------------------------|
 | `pikt.jar`                      | The main executable                                                                                              |
 | `colors.properties`             | The [default color scheme](https://github.com/iamgio/pikt/blob/master/core/src/main/resources/colors.properties) |
-| `colors.png`                    | The default color scheme as a visual palette image                                                               |
+| `colors.png`                    | The default color scheme as a visual [palette image](Exporting-schemes)                                                               |
 | `kotlin-compiler-[version].zip` | The Kotlin compiler needed to compile/interpret sources                                                          |
 | `lib`                           | External libraries, including the stdlib                                                                         |
 
