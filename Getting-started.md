@@ -36,3 +36,7 @@ On-the-fly interpretation is also available via `-interpret`:
 ...with your code and learn features from this wiki.  
 I personally use Photoshop to edit sources, but any pixel art editor will be fine.  
 The [Piskel](https://www.piskelapp.com) web app is also a good choice.
+
+<br>
+
+> **[How does the _Hello world!_ example work?](https://github.com/iamgio/pikt/wiki/Hello-world)**
