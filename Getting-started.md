@@ -11,21 +11,17 @@ The archive contains:
 | `colors.properties`             | The [default color scheme](https://github.com/iamgio/pikt/blob/master/core/src/main/resources/colors.properties) |
 | `colors.png`                    | The default color scheme as a visual [palette image](Exporting-schemes)                                                               |
 | `kotlin-compiler-[version].zip` | The Kotlin compiler needed to compile/interpret sources                                                          |
-| `lib`                           | External libraries, including the stdlib                                                                         |
+| `lib`                           | External libraries, including the stdlib
+| `helloworld.png`                | A ready-to-use _Hello world!_ Pikt source
 
 # Unzip
 
 ...the Kotlin compiler anywhere to extract the `kotlinc` folder.
 
-# Create
-...a very small (e.g. 5x5 pixels) white image with any editor you like and save it as a PNG file.  
-I personally use Photoshop, but any pixel art editor will be fine.  
-The [Piskel](https://www.piskelapp.com) web app is also a good choice.
-
 # Test
 ...if everything is set: run  
-`java -Dsource=<your_image.png> -Dcolors=colors -Dtargets=jvm -Djvmcompiler=<path_to_kotlinc>/bin/kotlinc -jar pikt.jar`  
-This should compile a JAR executable into the `out/` folder that will do nothing since your source image is empty.  
+`java -Dsource=helloworld.png -Dcolors=colors -Dtargets=jvm -Djvmcompiler=<path_to_kotlinc>/bin/kotlinc -jar pikt.jar`  
+This should compile a JAR executable into the `out/` folder that prints _Hello world!_.  
 
 > Note: append `.bat` to the `-Djvmcompiler` property if you are on Windows.  
 
@@ -33,5 +29,10 @@ This should compile a JAR executable into the `out/` folder that will do nothing
 
 <br>
 
-On-the-fly interpretation is also available:  
-`java -Dsource=<your_image.png> -Dcolors=colors -Djvmcompiler=<path_to_kotlinc>/bin/kotlinc -jar pikt.jar -interpret`
+On-the-fly interpretation is also available via `-interpret`:  
+`java -Dsource=helloworld.png -Dcolors=colors -Djvmcompiler=<path_to_kotlinc>/bin/kotlinc -jar pikt.jar -interpret`
+
+# Play
+...with your code and learn features from this wiki.  
+I personally use Photoshop to edit sources, but any pixel art editor will be fine.  
+The [Piskel](https://www.piskelapp.com) web app is also a good choice.
