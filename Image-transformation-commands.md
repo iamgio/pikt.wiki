@@ -75,7 +75,11 @@ Creates a copy of the source image with one statement per line, including empty 
 # Standardize + decompact
 **Command:** `-standardecompact`  
 
-**Description:** Runs `-standardize` and `-decompact`.
+**Description:**  
+Replaces certain colors with others.
+
+**Arguments:**  
+- `swaps`: a list of pairs `OLD:NEW`, separated by a comma, where `OLD` is the color to be replaced and `NEW` is the color to set, both as hexadecimal values. For example: `FF0000:FFFF00,00FF00:0000FF` replaces red with yellow and green with blue.
 
 **Properties needed:**
 - `source`: image to standardize and decompact;
@@ -84,6 +88,11 @@ Creates a copy of the source image with one statement per line, including empty 
 
 # Color swap
 **Command:** `-colorswap=<swaps>`
+
+**Description:**
+
+**Properties needed:**
+- `source`: image to affect;
 
 # Mask
 **Command:** `-mask=<mask path>`
