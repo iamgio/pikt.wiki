@@ -102,9 +102,9 @@ Replaces certain colors with others.
 Applies a 'shape' mask to the source image without altering its content.
 
 **Arguments:**  
-- `mask path`: path to an image that generates the shape mask. An ideal mask image has a white (`#FFFFFF`) background with black (`#000000`) pixels where the actual shape is.
+- `mask path`: path to an image that generates the shape mask. A mask image has a transparent background with solid pixels where the actual shape is.
 
-> **Note:** the amount of pixels of the source image has to match the amount of black pixels of the mask image.
+> **Note:** the amount of pixels of the source image has to match the amount of solid pixels of the mask image.
 
 **Properties needed:**
 - `source`: image to mask.
