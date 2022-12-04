@@ -93,7 +93,18 @@ Replaces certain colors with others.
 - `swaps`: a list of pairs `OLD:NEW`, separated by a comma, where `OLD` is the color to be replaced and `NEW` is the color to set, both as hexadecimal values. For example: `FF0000:FFFF00,00FF00:0000FF` replaces red with yellow and green with blue.
 
 **Properties needed:**
-- `source`: image to affect;
+- `source`: image to affect.
 
 # Mask
 **Command:** `-mask=<mask path>`
+
+**Description:**  
+Applies a 'shape' mask to the source image without altering its content.
+
+**Arguments:**  
+- `mask path`: path to an image that generates the shape mask. An ideal mask image has a white (`#FFFFFF`) background with black (`#000000`) pixels where the actual shape is.
+
+> **Note:** the amount of pixels of the source image has to match the amount of black pixels of the mask image.
+
+**Properties needed:**
+- `source`: image to mask.
