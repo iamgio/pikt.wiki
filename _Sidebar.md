@@ -17,6 +17,7 @@
 - [String reverser](String-reverser-breakdown)
 - [Fibonacci](Fibonacci-breakdown)
 - [Prime numbers](Prime-numbers-breakdown)
+- [FizzBuzz](FizzBuzz-breakdown)
 - [Insertion sort](Insertion-sort-breakdown)
 
 # Into Pikt
