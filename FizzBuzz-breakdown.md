@@ -13,7 +13,7 @@ This is what it would look like without the first two commands:
 
 Still a bit of a mess, right? Let's also run `-decompact`:
 
-![](https://user-images.githubusercontent.com/16124324/214391032-7bcaeac3-0b69-4ff4-aa89-9c155fc5e7e3.png)
+![](https://user-images.githubusercontent.com/16124324/214391227-42af29c0-16f6-44ef-b39e-76637a750ce1.png)
 
 Step-by-step explanation: to do
 
