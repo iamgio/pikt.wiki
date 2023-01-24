@@ -9,7 +9,7 @@ This sample prints the first 30 cases of FizzBuzz: for each number in range, the
 The final source was automatically generated via the `-recolorize`, and `-colorswap` and `-compact` commands. [(?)](https://github.com/iamgio/pikt/wiki/Image-transformation-commands)  
 This is what it would look like without the first two commands:
 
-![](https://user-images.githubusercontent.com/16124324/214388896-16ca2c0c-8ada-41a4-b941-57f693268dd0.png)
+![](https://user-images.githubusercontent.com/16124324/214393354-088c8ca7-a901-498f-9eaf-6fab8336920f.png)
 
 Still a bit of a mess, right? Let's also run `-decompact`:
 
