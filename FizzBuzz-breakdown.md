@@ -15,5 +15,6 @@ Still a bit of a mess, right? Let's also run `-decompact`:
 
 ![](https://user-images.githubusercontent.com/16124324/214391227-42af29c0-16f6-44ef-b39e-76637a750ce1.png)
 
-Step-by-step explanation: to do
+Step-by-step explanation:
 
+![Explanation](https://user-images.githubusercontent.com/16124324/214409384-4614bc68-ba1e-4cea-a84c-21ba1510430c.png)
