@@ -10,10 +10,10 @@ This page is work in progress!
 - [Mask](#Mask)
 
 **Note:** all of the commands below produce an image output which, by default, is named after the source image followed by a tag.  
-The output file can be manually set to any file by using `-imgoutput=path`, which can also be used to chain two or more of the following commands.
+The output file can be manually set to any file by using `--imgoutput=path`, which can also be used to chain two or more of the following commands.
 
 # Recolorize
-**Command:** `-recolorize[=method]`
+**Command:** `recolorize[=method]`
 
 **Description:**  
 Creates a copy of the source image (that relies on the default scheme) and adapts it to a custom scheme.
@@ -31,7 +31,7 @@ It can be either `first` (default), `last` or `random`;
 to do
 
 # Standardize
-**Command:** `-standardize`
+**Command:** `standardize`
 
 **Description:**  
 Creates a copy of the source image (that relies on a custom scheme) and adapts it to the default scheme.
@@ -45,7 +45,7 @@ Creates a copy of the source image (that relies on a custom scheme) and adapts i
 to do
 
 # Compact
-**Command:** `-compact[=size]`
+**Command:** `compact[=size]`
 
 **Description:**  
 Creates a copy of the source image where pixels are one next to another, except for line breaks, without any whitespace between them.
@@ -63,7 +63,7 @@ For example: `w10h5` = 10 x 5, `w10` = 10 x _auto_, `h5` = _auto_ x 5);
 to do
 
 # Decompact
-**Command:** `-decompact`
+**Command:** `decompact`
 
 **Description:**  
 Creates a copy of the source image with one statement per line, including empty lines that separate blocks in order to improve readability.
@@ -73,10 +73,10 @@ Creates a copy of the source image with one statement per line, including empty 
 - `colors`: scheme used;
 
 # Standardize + decompact
-**Command:** `-standardecompact`
+**Command:** `standardecompact`
 
 **Description:**  
-Runs `-standardize` and `-decompact`.
+Runs `standardize` and `decompact`.
 
 **Properties needed:**
 - `source`: image to standardize and decompact;
@@ -84,7 +84,7 @@ Runs `-standardize` and `-decompact`.
 - `lib` (optional): library files used.
 
 # Color swap
-**Command:** `-colorswap=<swaps>`
+**Command:** `colorswap=<swaps>`
 
 **Description:**  
 Replaces certain colors with others.
