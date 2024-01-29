@@ -30,12 +30,11 @@ This should compile a JAR executable into the `out/` folder that prints _Hello w
 <br>
 
 On-the-fly interpretation is also available via `-interpret`:  
-`java -Dsource=helloworld.png -Dcolors=colors -Djvmcompiler=<path_to_kotlinc>/bin/kotlinc -jar pikt.jar -interpret`
+`java -Dsource=helloworld.png -Dcolors=colors -Djvmcompiler=<path_to_kotlinc>/bin/kotlinc -jar pikt.jar --interpret`
 
 # Play
 ...with your code and learn features from this wiki.  
-I personally use Photoshop to edit sources, but any pixel art editor will be fine.  
-The [Piskel](https://www.piskelapp.com) web app is also a good choice.
+Any pixel art editor will be fine: the [Piskel](https://www.piskelapp.com) web app is a good choice.
 
 <br>
 
