@@ -13,9 +13,9 @@ properties:
   - jvmcompiler: path/to/kotlinc
 
 commands:
-  - nocompile
-  - printoutput
-  - interpret
+  - --nocompile
+  - --printoutput
+  - --interpret
 
 # Tasks are optional lists of sub-projects just like above.
 # Tasks are run via -Dtask=name
@@ -24,7 +24,7 @@ tasks:
       properties:
         - colors: my_color_scheme
       commands:
-        - imgoutput: repainted.png
+        - --imgoutput: repainted.png
         - recolorize
 ```
 
