@@ -10,7 +10,7 @@ This page is work in progress!
 - [Mask](#Mask)
 
 **Note:** all of the commands below produce an image output which, by default, is named after the source image followed by a tag.  
-The output file can be manually set to any file by using `--imgoutput=path`, which can also be used to chain two or more of the following commands.
+The output file can be manually set to any file by using `--imgoutput=path`, which can also be used to chain two or more of the following commands when `--chainoutput` is enabled.
 
 # Recolorize
 **Command:** `recolorize[=method]`
