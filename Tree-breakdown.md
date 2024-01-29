@@ -1,7 +1,7 @@
 ![Tree](https://i.imgur.com/aKg4I59.png)
 
 This funny sample prints _"A tree!"_ out of a... tree.  
-[Here](https://github.com/iAmGio/pikt/blob/master/src/test/resources/schemes/tree.properties) you can find the color scheme used. Without it, obtained via the `-standardize` command, it would look like this:
+[Here](https://github.com/iAmGio/pikt/blob/master/src/test/resources/schemes/tree.properties) you can find the color scheme used. Without it, obtained via the `standardize` command, it would look like this:
 
 ![Tree-1](https://i.imgur.com/0iRR0ZJ.png)
 
