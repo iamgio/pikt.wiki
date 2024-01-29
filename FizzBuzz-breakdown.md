@@ -6,7 +6,7 @@ This sample prints the first 30 cases of FizzBuzz: for each number in range, the
 - _FizzBuzz_ if it is divisible by both 3 and 5;
 - the number itself otherwise.
 
-The final source was automatically generated via the `-recolorize`, and `-colorswap` and `-compact` commands. [(?)](https://github.com/iamgio/pikt/wiki/Image-transformation-commands)  
+The final source was automatically generated via the `recolorize`, `colorswap` and `compact` commands. [(?)](https://github.com/iamgio/pikt/wiki/Image-transformation-commands)  
 This is what it would look like without the first two commands:
 
 ![](https://user-images.githubusercontent.com/16124324/214393354-088c8ca7-a901-498f-9eaf-6fab8336920f.png)
