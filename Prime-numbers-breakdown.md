@@ -1,7 +1,7 @@
 ![Primes](https://i.imgur.com/bP5fuyc.png)
 
 This sample prints the first 30 prime numbers.  
-Running the `-standardecompact` command (with the correct [color scheme](https://github.com/iAmGio/pikt/blob/master/core/src/test/resources/schemes/prime_numbers.properties) set) produces the following:
+Running the `standardecompact` command (with the correct [color scheme](https://github.com/iAmGio/pikt/blob/master/core/src/test/resources/schemes/prime_numbers.properties) set) produces the following:
 
 ![Primes_1](https://i.imgur.com/f633JqH.png)
 
